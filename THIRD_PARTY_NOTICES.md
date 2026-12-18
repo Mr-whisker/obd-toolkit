@@ -1,0 +1,3 @@
+# Third-party notices
+
+OBD Toolkit's original source uses the MIT License. It requires the separately installed [python-OBD](https://github.com/brendan-w/python-OBD) library (`obd` on PyPI), maintained by its respective contributors and licensed under the [GNU General Public License, version 2](https://github.com/brendan-w/python-OBD/blob/master/LICENSE). The library is not bundled with this repository. The license for OBD Toolkit's own source does not change the terms of python-OBD. If distributing a combined application that incorporates this dependency, observe the applicable GPLv2 requirements and accompanying notices.
